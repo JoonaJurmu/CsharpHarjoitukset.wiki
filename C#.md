@@ -15,8 +15,16 @@ Luokkaan voidaan myös määritellä funktioita, joita olio-ohjelmoinnissa kutsu
 
 Kun luokkaan tai ylipäänsä C#-ohjelmaan määritellään ominaisuuksia ne ovat muuttujia (variable). Käännettävissä ohjelmointikielissä muuttujien tietotyyppi on määriteltävä (type definition) ennen kuin muuttujalle annetaan arvo. Useimmissa tulkkikielissä tyyppi määräytyy silloin, kun muuttujalle annetaan arvo (set value).
 
+## Yksinkertaiset tietotyypit
+
 |Englanti | Suomi | Käyttötarkoitus
 |---|---|---|
 int | kokonaisluku | Numerot ilman desimaaliosaa, esim. 5
 char | kirjain | Yksittäinen merkki, esim. "k", huomaa kirjoitusasun lainausmerkit
 string | merkkijono | Useammasta kirjaimesta koostuva teksti, esim. "Joona" voidaan myös käyttää puolilainausmerkkejä tarvittaessa, esim. 'Joona"Kyylä"Jurmu' suositeltavaa on kuitenkin käyttää täysiä lainausmerkkejä "Joona's favorite language is Python" 
+bool | totuusarvo | Boolen algebran totuusarvot true (tosi) ja false (epätosi) 
+decimal | desimaaliluku | suuri numeerinen tarkkuus max 29 numeroa
+float | perustarkkuuden liukuluku | tarkkuus max 9 numeroa
+double | kaksoistarkkuuden liukuluku | tarkkuus max 17 numeroa
+
+> :bulb:
