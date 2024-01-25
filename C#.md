@@ -20,7 +20,7 @@ Kun luokkaan tai ylipäänsä C#-ohjelmaan määritellään ominaisuuksia ne ova
 |Englanti | Suomi | Käyttötarkoitus
 |---|---|---|
 int | kokonaisluku | Numerot ilman desimaaliosaa, esim. 5
-long | kokonaisluku 64 bittiä | mukana etumerkki
+long | kokonaisluku 64 bittiä, mukana etumerkki | 03914587013948570134875
 char | kirjain | Yksittäinen merkki, esim. "k", huomaa kirjoitusasun lainausmerkit
 string | merkkijono | Useammasta kirjaimesta koostuva teksti, esim. "Joona" voidaan myös käyttää puolilainausmerkkejä tarvittaessa, esim. 'Joona"Kyylä"Jurmu' suositeltavaa on kuitenkin käyttää täysiä lainausmerkkejä "Joona's favorite language is Python" 
 bool | totuusarvo | Boolen algebran totuusarvot true (tosi) ja false (epätosi) 
